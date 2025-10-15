@@ -1,3 +1,4 @@
+console.log("test");
 
 
 
@@ -12,7 +13,7 @@ setUser()
 // {} - object
 // id - string
 
-setUserId(id){
+function setUserId(id){
     // bla
 }
 
